@@ -1,0 +1,8 @@
+$kind: http-request
+name: Put Example
+url: http://localhost:3000
+method: PUT
+body:
+  type: json
+  content: ""
+order: 4371393665889352
